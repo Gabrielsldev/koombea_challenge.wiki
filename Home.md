@@ -20,5 +20,8 @@ The information display to the user needs to follow the pattern bellow:
 - User can see a **summary** with all the contacts imported.
 - The user has access to a **log**.
 - The **status** of each file is need to be shown.
+---
+# Implementation
 
+The application was done with **Django**. **Pandas** was used to handle the CSV files and the validations, along side with some **regular expressions**. Python's **Requests** was used to access an API to find out the credit card's franchise. The library **validate-email** was used for e-mail validation and **django-cryptography** for encrypting credit cards numbers.
 
